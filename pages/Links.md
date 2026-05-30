@@ -19,3 +19,4 @@
 - Stack Exchange
    - Stack Overflow
       - [java - Generate sample Json output from Json Schema](https://stackoverflow.com/questions/21894873/generate-sample-json-output-from-json-schema)
+- exercism / [jq](https://exercism.org/tracks/jq)
